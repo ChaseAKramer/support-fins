@@ -1,5 +1,9 @@
 # Support Fins
 
+> **Windows desktop version (this fork):
+> [download PrintFins.exe](https://github.com/ChaseAKramer/support-fins/releases/latest/download/PrintFins.exe)**.
+> One file, no install, works offline, and updates from the original project. [Details](desktop/README.md)
+
 **Tip a part on edge, and Support Fins adds the breakaway support fins that make that
 orientation printable — baked right into the STL.**
 
